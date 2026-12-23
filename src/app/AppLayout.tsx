@@ -130,7 +130,7 @@ function Shell() {
 
   return (
     <div
-      className={`flex h-screen flex-col md:flex-row ${resizing ? 'cursor-col-resize select-none' : ''}`}
+      className={`flex h-screen h-dvh flex-col md:flex-row ${resizing ? 'cursor-col-resize select-none' : ''}`}
     >
       <a
         href="#main"

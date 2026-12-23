@@ -18,9 +18,14 @@ body {
 
 /* Editor surface fills its container and keeps the page background in both themes */
 .cm-editor {
-  height: 100%;
+  height: auto;
   background: transparent !important;
   font-size: 0.95rem;
+}
+@media (min-width: 768px) {
+  .cm-editor {
+    height: 100%;
+  }
 }
 .cm-editor.cm-focused {
   outline: none;
@@ -30,8 +35,10 @@ body {
 }
 
 /* Visual (WYSIWYG) editor: Milkdown/ProseMirror content, styled with the typography plugin plus what it lacks. */
-.visual-editor .milkdown {
-  height: 100%;
+@media (min-width: 768px) {
+  .visual-editor .milkdown {
+    height: 100%;
+  }
 }
 .visual-editor .ProseMirror {
   @apply prose prose-neutral dark:prose-invert max-w-none min-h-full p-4 break-words outline-none;

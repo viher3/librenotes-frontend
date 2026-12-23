@@ -441,7 +441,7 @@ function DocumentEditor({ note, noteKey, onKeyChange, onLock }: DocumentEditorPr
   }
 
   return (
-    <div className="flex h-full min-h-[28rem] flex-col gap-3" {...dropProps}>
+    <div className="flex min-h-[28rem] flex-col gap-3 md:h-full" {...dropProps}>
       <Breadcrumbs path={note.path} current={draft.title.trim() || t('untitled')} />
       <div className="flex items-center gap-3">
         <EditableIcon
@@ -572,7 +572,7 @@ function DocumentEditor({ note, noteKey, onKeyChange, onLock }: DocumentEditorPr
       />
 
       <div
-        className={`min-h-[16rem] flex-1 overflow-auto rounded-md ${editing ? 'border border-neutral-200 dark:border-neutral-800' : 'cursor-text'}`}
+        className={`min-h-[16rem] rounded-md md:flex-1 md:overflow-auto ${editing ? 'border border-neutral-200 dark:border-neutral-800' : 'cursor-text'}`}
         onClick={(event) => {
           if (editing) return
           // Links open, and selecting text to copy it is not a request to edit.

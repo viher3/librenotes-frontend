@@ -67,8 +67,7 @@ export default function MarkdownEditor({
         const active = document.activeElement
         if (autoFocus && (active === null || active === document.body)) created.focus()
       }}
-      height="100%"
-      className="h-full"
+      className="md:h-full"
       basicSetup={{
         lineNumbers: false,
         foldGutter: false,

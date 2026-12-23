@@ -283,7 +283,7 @@ export default function VisualEditor({
 
   return (
     <>
-      <div ref={host} className="visual-editor h-full" data-testid="visual-editor" />
+      <div ref={host} className="visual-editor md:h-full" data-testid="visual-editor" />
       {slash && (
         <SlashMenu
           id={listId}
